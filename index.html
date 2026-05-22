@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List Life Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <section class="hero-panel" aria-labelledby="greeting-title">
+      <div class="top-actions">
+        <label class="theme-toggle">
+          <input type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
+          <span>Dark mode</span>
+        </label>
+      </div>
+
+      <p class="eyebrow">Life Dashboard</p>
+      <time id="current-time" class="clock" datetime="">00:00:00</time>
+      <p id="current-date" class="date-text">Monday, January 1, 2026</p>
+      <h1 id="greeting-title">Good Morning</h1>
+
+      <form id="name-form" class="name-form" autocomplete="off">
+        <label for="name-input">Your name</label>
+        <div class="field-row">
+          <input id="name-input" type="text" maxlength="24" placeholder="Add your name">
+          <button type="submit">Save</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel timer-panel" aria-labelledby="timer-title">
+      <div class="section-heading">
+        <p class="eyebrow">Pomodoro</p>
+        <h2 id="timer-title">Focus Timer</h2>
+      </div>
+      <p id="timer-display" class="timer-display">25:00</p>
+      <div class="timer-actions" aria-label="Focus timer controls">
+        <button id="start-timer" type="button" class="primary-button">Start</button>
+        <button id="stop-timer" type="button">Stop</button>
+        <button id="reset-timer" type="button">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel tasks-panel" aria-labelledby="tasks-title">
+      <div class="section-heading">
+        <p class="eyebrow">Today</p>
+        <h2 id="tasks-title">Tasks</h2>
+      </div>
+
+      <form id="task-form" class="task-form" autocomplete="off">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="Add a new task..." required>
+        <button type="submit" class="primary-button">Add</button>
+      </form>
+
+      <p id="task-message" class="message" role="status" aria-live="polite"></p>
+      <ul id="task-list" class="task-list" aria-label="Task list"></ul>
+    </section>
+
+    <section class="panel links-panel" aria-labelledby="links-title">
+      <div class="section-heading">
+        <p class="eyebrow">Shortcuts</p>
+        <h2 id="links-title">Quick Links</h2>
+      </div>
+
+      <form id="link-form" class="link-form" autocomplete="off">
+        <label class="sr-only" for="link-name-input">Link name</label>
+        <input id="link-name-input" type="text" placeholder="Link name" required>
+        <label class="sr-only" for="link-url-input">URL</label>
+        <input id="link-url-input" type="text" placeholder="example.com or https://example.com" required>
+        <button type="submit" class="primary-button">Add Link</button>
+      </form>
+
+      <div id="quick-links" class="quick-links" aria-label="Saved quick links"></div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
